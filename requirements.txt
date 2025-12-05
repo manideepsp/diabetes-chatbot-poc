@@ -1,0 +1,22 @@
+flask
+flask-cors
+sqlalchemy
+psycopg[binary]
+psycopg2-binary
+python-dotenv
+requests
+
+# LLM / graph
+langgraph
+langchain-ollama
+
+# Vector DB and embeddings
+qdrant-client
+sentence-transformers
+numpy
+
+# Utilities
+tqdm
+pdfminer.six
+scikit-learn
+joblib

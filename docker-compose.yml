@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    container_name: diabetes-app
+    ports:
+      - "5000:5000"
+    environment:
+      # It's recommended to use an env_file or pass these at runtime
+      - QDRANT_URL
+      - QDRANT_API_KEY
+      - QDRANT_COLLECTION
+      - DEBUG
+      - POSTGRES_HOST
+      - POSTGRES_PORT
+      - POSTGRES_DB
+      - POSTGRES_USER
+      - POSTGRES_PASSWORD
+    env_file:
+      - .env
+    volumes:
+      - ./:/app:cached
+    networks:
+      - appnet
+
+networks:
+  appnet:
+    driver: bridge
+
+# Note: qdrant and postgres are expected to be provided externally and not started by this compose file.
+# If you want a local development stack, you can add qdrant and postgres services here (commented out).

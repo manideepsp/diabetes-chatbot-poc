@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Coverage / testing
+.coverage*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+
+# Build artifacts
+build/
+dist/
+site/
+*.spec
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.*
+*.env
+
+# Node (if any)
+node_modules/
+
+# Local data/cache
+*.sqlite3
+*.db
+instance/
+.cache/
+
+# Project-specific
+
+
+# Keep example env committed
+!.env.example
+
+# Model artifacts
+model_artifacts/
+*.joblib
+
+# Local vector/LLM data (if any)
+qdrant_storage/
+ollama_models/
+
+# Caches
+*.cache
+.cache/
+
